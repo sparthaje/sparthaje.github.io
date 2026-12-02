@@ -2,23 +2,8 @@
 async function loadContent() {
     try {
         const text = `# Biography 
-Hi, I'm Shreepa. I like to build autonomous systems that reason and adapt in the real world. Currently, I work on self-driving at NVIDIA. Previously, I worked on autonomous race-cars and quadrotors at the University of Virginia. \\\\
+Hi, I'm Shreepa. I like to build autonomous systems that reason and adapt in the real world. Currently, I work on self-driving at NVIDIA. Previously, I worked on the full perception stack for autonomous race-cars and researched diffusion policies quadrotors at the University of Virginia. \\\\
 
-My research interests include: collaboration within self-driving fleets, multi-robot manipulation, and developing intuition through repeated experience. 
-
-# Research
-
-## BoundaryPredictor: Imitating Cost-Minimized Trajectory Sampling for Autonomous Drone Racing
-
-- URL: pages/minsnapimitation/index.html
-- Date: May, 2024
-- Tags: Capstone, Motion Planning, Drones
-
-## Research Project 1
-
-- URL: test.html
-- Date: Jan 1, 2020
-- Tags: Cars
 
 # Projects
 
